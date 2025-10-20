@@ -1,0 +1,138 @@
+*{
+  font-family: sans-serif;
+  padding: 0;
+  margin: 0;
+  color:white ;
+  text-decoration: none;
+}
+body{
+  background-color: #001;
+  display: flex;
+
+}
+
+ul{
+  list-style: none;
+  height:95%;
+  position:relative;
+
+}
+.img{
+
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solide white;
+  flex-shrink: 0;   
+}
+.img img{
+  width: 100%;
+}
+.profile{
+  display:flex;
+  align-items: center;
+  gap:30px
+}
+.sidebar{
+  background-color: #123;
+  width: 60px;
+  height: 100vh;
+  padding:20px;
+  overflow: hidden;
+  transition: 0.5s;
+}
+.sidebar:hover{
+  width: 250px;
+}
+
+a{
+  display: block;
+  padding: 10px;
+  margin:10px 0;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  transition: 0.5s;
+}
+ul li a:hover,.active,.info .card:hover, td:hover{
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 8px;
+}
+
+.out{
+  position:absolute;
+  bottom :0;
+  width: 100%;
+}
+.out a {
+  background-color: rgba(255, 0, 0, 0.911);
+}
+i{
+  font-size: 30px;
+}
+.centent{
+  width: 100%;
+  margin: 10px;
+}
+.title{
+  padding: 8px;
+  margin: 10px 0px;
+  border-radius: 8px;
+  background-color: rgb(20, 115, 231);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.info{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+
+}
+.card{
+  border-radius: 8px;
+  flex-grow: 1;
+  padding: 20px;
+  background-color: #123;
+  height: 150px;
+  width: 150px;
+  display:flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.card i{
+  font-size: 50px;
+}
+.card data{
+  text-align: center;
+}
+table{
+  width: 100%;
+  text-align: center;
+  border-spacing: 6px;
+}
+td{
+  background-color: #123;
+  height: 40px;
+  border-radius: 8px;
+}
+th{
+  background-color:rgb(27, 125, 230) ;
+  height: 40px;
+  border-radius: 8px;
+}
+.price, .count {
+  padding: 6px;
+  border-radius: 8px;
+}
+.price{
+  background-color: green;
+}
+.count{
+  background-color: gold;
+  color: black;
+}
